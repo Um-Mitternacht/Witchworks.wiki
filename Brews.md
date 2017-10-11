@@ -54,7 +54,7 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Blaze powder** adds strength.
 
-*Rabbits foot** adds jump boost.
+**Rabbits foot** adds jump boost.
 
 **Glistering melon** adds instant health.
 
