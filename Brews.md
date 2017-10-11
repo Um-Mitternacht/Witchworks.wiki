@@ -24,4 +24,6 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Rotten flesh** adds hunger.
 
+**Notch Apples** add the notched effect, which applies all of the effects of a notch apple.
+
 WIP
