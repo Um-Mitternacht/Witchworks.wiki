@@ -46,7 +46,7 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Ghast tears** add regeneration.
 
-**Golden carrots* add night vision.
+**Golden carrots** add night vision.
 
 **Sugar** adds speed.
 
