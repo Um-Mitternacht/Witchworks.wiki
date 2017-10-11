@@ -20,4 +20,6 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Salt** adds the salt land effect, which if thrown, turns farmland into coarse dirt.
 
+**Ink sacks** add blindness.
+
 WIP
