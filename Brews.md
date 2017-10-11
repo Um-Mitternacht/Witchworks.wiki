@@ -9,3 +9,9 @@ Predefined brews require a specific set of ingredients, and all must have one ma
 **War Water:** In this particular order, you will need a stack of 6 iron nuggets, a poisonous potato, rotten flesh, salt, and a piece of jasper. This brew, when thrown at a target, will inflict various horrible debuffs.
 
 WIP
+
+# Custom Brews
+
+Custom brews are not as limited, but require a mandrake root to start.
+
+WIP
