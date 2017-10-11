@@ -106,4 +106,38 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Mint seeds** add ice world, allowing you to convert areas into a wintery wonderland.
 
+**Kelp** adds path of the deep, which allows you to swim faster.
+
+**Jasper** adds rock pulverize, which destroys stone. Handy.
+
+**Amethyst** adds till land, which when thrown, tills land.
+
+**Packed ice** adds snow trail, which causes you to leave a trail of snow as you walk.
+
+**Iron nugget** adds sinking, which makes you well, sink.
+
+**Brown mushrooms** add prune leaves, which destroys leaves.
+
+**Red mushrooms** add auto plant, which plants seeds left on the ground in suitable farmland.
+
+**Ginger** adds ignition, which lights you on fire. Do not combine with volatile.
+
+**Carnivorous teeth** add outcast's shame, which damages illagers.
+
+**Wool of bat** adds grace, which cancels all fall damage.
+
+**Mycelium** adds mycological corruption, allowing you to make your surroundings resemble a mushroom island.
+
+**Grass** adds growth, which is rather useful for terraforming.
+
+**Red sand** adds seteh's wastes, which converts sand and sandstone into their red sand counterparts.
+
+**Mossy cobblestone** adds ozymandias, which ruins your surroundings.
+
+**Red nether brick** adds hell's wroth, which encases a target in magma.
+
+**Nethersteel** adds fire world, which turns your surroundings into a hellish scene.
+
+**Dimensional sand** adds ender inhibition, which prevents an enderman from teleporting.
+
 WIP
