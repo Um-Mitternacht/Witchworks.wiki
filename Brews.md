@@ -14,4 +14,6 @@ WIP
 
 Custom brews are not as limited, but require a mandrake root to start.
 
+**Tulsi** adds the purity effect, which clears all negative brew effects.
+
 WIP
