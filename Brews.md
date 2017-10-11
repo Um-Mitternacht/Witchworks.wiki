@@ -40,4 +40,26 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Silphium** adds the flower apparition effect, which if thrown, grows flowers at that spot.
 
+**Spider eyes** add poison.
+
+**End stone** adds slowness.
+
+**Ghast tears** add regeneration.
+
+**Golden carrots* add night vision.
+
+**Sugar** adds speed.
+
+**Magma cream** adds fire resistance.
+
+**Blaze powder** adds strength.
+
+*Rabbits foot** adds jump boost.
+
+**Glistering melon** adds instant health.
+
+**Pufferfish** adds water breathing.
+
+**Blue orchids** add luck.
+
 WIP
