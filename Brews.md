@@ -90,4 +90,20 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Mint** adds extinguish, which puts out all fires on you.
 
+**Cobwebs** add spider nightmare, which surrounds a target in webs, and if its powerful enough, spiders will spawn.
+
+**Snowball** adds frostbite, which can encase a target an ice, and freeze water.
+
+**TNT** adds volatile, which makes you explode upon taking damage.
+
+**Aconite** adds wolfs bane, which harms wolves, and may harm other similar creatures in the future.
+
+**Wormwood** adds bane of arthropods, which damages arthropods.
+
+**Silphium seeds** add harvest, which instantly harvests crops when thrown.
+
+**Chorus fruit** adds cursed leaping, which makes you jump at random.
+
+**Mint seeds** add ice world, allowing you to convert areas into a wintery wonderland.
+
 WIP
