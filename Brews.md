@@ -22,4 +22,6 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Ink sacks** add blindness.
 
+**Rotten flesh** adds hunger.
+
 WIP
