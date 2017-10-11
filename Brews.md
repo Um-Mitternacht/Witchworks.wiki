@@ -10,6 +10,10 @@ Predefined brews require a specific set of ingredients, and all must have one ma
 
 **Tint Skin:** In this particular order, you will need one piece of the dye you wish your skin to change color to, and netherwart.
 
+**Overcoat:** In this order, this brew is created with 1 wool of bat, 1 tongue of dog, 1 silver scales, 1 tulsi, 1 dimensional sand, 1 iron nugget, and 1 netherwart. This brew reflects most damage. No, it won't save you from falling to your death.
+
+**Absence:** In this order, this brew is created with 1 salt, 1 bone, 1 iron nugget, and 1 netherwart. This brew removes all brew effects, good or bad.
+
 WIP
 
 # Custom Brews
