@@ -12,8 +12,12 @@ WIP
 
 # Custom Brews
 
-Custom brews are not as limited, but require a mandrake root to start.
+Custom brews are not as limited, but require a mandrake root to start. However, to extend an effect, you can use redstone dust, redstone blocks, and quartz, with quartz being the most effective and allowing for the longest effects. To amplify an effect, add glowstone, glowstone blocks, or nuummite, with nuummite being the most effective, ramping it up to level 4. Dragon's Breath can create lingering brews, and Gunpowder can create splash brews. Note that you must amplify and extend the effect you put in first, before putting in another, if you wish to receive the full benefits of this system. Just watch out for the slim chance of it blowing up.
 
 **Tulsi** adds the purity effect, which clears all negative brew effects.
+
+**Silver Scales** adds the bulletproof effect, which nullifies all projectile damage.
+
+**Salt** adds the salt land effect, which if thrown, turns farmland into coarse dirt.
 
 WIP
