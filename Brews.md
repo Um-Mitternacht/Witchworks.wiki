@@ -62,4 +62,32 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Blue orchids** add luck.
 
+**Beeswax** adds slowness.
+
+**Fermented spider eyes** add weakness.
+
+**Poisonous potatoes** add nausea.
+
+**Belladonna** adds wither.
+
+**Asphodel** adds bad luck.
+
+**Lavender** adds haste.
+
+**Prismarine crystals** add glowing.
+
+**Prismarine shards** add mining fatigue.
+
+**Shulker shells** add levitation.
+
+**Nether stars** add resistance.
+
+**Coquina** adds shell armor, which damages attackers.
+
+**Thistle** adds health boost.
+
+**Golden apples** add absorption.
+
+**Mint** adds extinguish, which puts out all fires on you.
+
 WIP
