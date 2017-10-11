@@ -2,7 +2,7 @@ A lot of things can be created with a cauldron. The standard brew is one thing.
 
 However, there are two different kinds of brews, predefined brews, and custom brews.
 
-#Predefined Brews
+# Predefined Brews
 
 Predefined brews require a specific set of ingredients, and all must have one mandrake seed, to start with.
 
