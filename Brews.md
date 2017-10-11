@@ -30,6 +30,8 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Hearts** add resistance.
 
-**Bonemeal** adds the fertilize effect, which fertilizes crops.
+**Bonemeal** adds the fertilize effect, which if thrown, fertilizes crops.
+
+**Silphium** adds the flower apparition effect, which if thrown, grows flowers at that spot.
 
 WIP
