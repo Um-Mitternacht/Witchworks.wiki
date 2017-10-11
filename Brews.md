@@ -8,6 +8,8 @@ Predefined brews require a specific set of ingredients, and all must have one ma
 
 **War Water:** In this particular order, you will need a stack of 6 iron nuggets, a poisonous potato, rotten flesh, salt, and a piece of jasper. This brew, when thrown at a target, will inflict various horrible debuffs.
 
+**Tint Skin:** In this particular order, you will need one piece of the dye you wish your skin to change color to, and netherwart.
+
 WIP
 
 # Custom Brews
