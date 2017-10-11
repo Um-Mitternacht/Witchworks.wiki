@@ -26,4 +26,10 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Notch Apples** add the notched effect, which applies all of the effects of a notch apple.
 
+**White Sage** adds the holy water effect, which damages undead if thrown.
+
+**Hearts** add resistance.
+
+**Bonemeal** adds the fertilize effect, which fertilizes crops.
+
 WIP
