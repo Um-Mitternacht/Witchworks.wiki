@@ -2,8 +2,6 @@ Not everything with the Cauldron involves brews. The cauldron is rather versatil
 
 # Creation of new fluids
 
-By putting honeycombs in a cauldron filled with water, honey can be made.
-
 By putting potatoes in a cauldron filled with water, oil can be made.
 
 # Cooking
@@ -16,8 +14,36 @@ By placing a banner in a cauldron filled with water, the patterns can be cleared
 
 # Rituals
 
-Unlike most of these entries, these cannot have any fluid in the cauldron. The items must be placed right into the cauldron.
+Unlike most of these entries, these cannot have any fluid in the cauldron. The items must be placed right into the cauldron, via right-clicking on the cauldron with the items. The order matters.
+
+Kelp can be made with 1 wheat seed, and 1 lilypad.
+
+Notch Apples can be created with 8 golden blocks, and 1 golden apple.
+
+Albedo White is created with 4 stone, and 1 white sage. (User input: Suggest to me a better recipe, and I will implement it.)
+
+Cobwebs can be made with 4 string, and 1 slime ball.
+
+Kenaf can be processed into string by placing two pieces of kenaf in.
+
+Wax can be created from leather by placing 2 leather and 1 salt.
+
+Slimeballs can be created with 1 cactus green dye, 1 rotten flesh, 1 wheat, and 1 salt.
+
+Extra bonemeal can be created by adding 1 bone in.
+
+WIP
 
 # Item Processsing
 
-WIP
+Some items must be processed, in a solution of water, to get their byproducts. Note that the cauldron must be heated, first.
+
+Hooves make slimeballs, if placed in a cauldron.
+
+Empty Honeycombs make wax, if placed in a cauldron.
+
+Honeycombs make honey, if placed in a cauldron.
+
+Acacia Logs make catechu brown dye, if placed in a cauldron.
+
+Wormwood makes absinthe green dye.
