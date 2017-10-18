@@ -66,6 +66,8 @@ Custom brews are not as limited, but require a mandrake root to start. However, 
 
 **Beeswax** adds slowness.
 
+**Bones** add corruption, which removes all positive brew effects.
+
 **Fermented spider eyes** add weakness.
 
 **Poisonous potatoes** add nausea.
