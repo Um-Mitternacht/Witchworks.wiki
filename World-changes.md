@@ -2,7 +2,7 @@ The world has been given some new generation, and some new extensions of existin
 
 # New generation:
 
-Several new ores were added, and each one spawns in a specific set of biomes, via the biomedictionary.
+Several new ores were added, and each one spawns in a specific set of biomes, via the biomedictionary. For instance, you will find nuummite in colder biomes.
 
 The beaches have their own stone now, Coquina, which is a limestone that will see some more uses later on.
 
