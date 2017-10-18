@@ -4,6 +4,8 @@ Not everything with the Cauldron involves brews. The cauldron is rather versatil
 
 By putting potatoes in a cauldron filled with water, oil can be made.
 
+By placing honey items in a cauldron filled with water, honey fluid can be made.
+
 # Cooking
 
 By putting specific food items in a cauldron filled with oil, they can be cooked.
