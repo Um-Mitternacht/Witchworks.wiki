@@ -12,7 +12,7 @@ By putting specific food items in a cauldron filled with oil, they can be cooked
 
 # Pattern removal and dye removal.
 
-By placing a banner in a cauldron filled with water, the patterns can be cleared. If leather is placed inside, they can also be washed of water.
+By placing a banner in a cauldron filled with water, the patterns can be cleared. If leather armor is placed inside, they can also be washed of water.
 
 # Rituals
 
