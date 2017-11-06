@@ -16,7 +16,7 @@ By placing a banner in a cauldron filled with water, the patterns can be cleared
 
 # Rituals
 
-Unlike most of these entries, these cannot have any fluid in the cauldron. The items must be placed right into the cauldron, via right-clicking on the cauldron with the items. The order matters.
+Like most of these recipes, they require water in the cauldron to function. The items must be placed right into the cauldron, via right-clicking on the cauldron with the items. The order matters.
 
 Kelp can be made with 1 wheat seed, and 1 lilypad.
 
